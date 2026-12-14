@@ -1,0 +1,44 @@
+#######################################
+# Syntax Coloring Map for MC Smart Car
+#######################################
+
+#######################################
+# Datatypes (KEYWORD1)
+#######################################
+
+Remote	KEYWORD1
+Motors	KEYWORD1
+Sonar	KEYWORD1
+LineFollower	KEYWORD1
+ServoMotor	KEYWORD1
+RemoteSource	KEYWORD1
+SerialRemoteSource	KEYWORD1
+Button	KEYWORD1
+
+#######################################
+# Methods and Functions (KEYWORD2)
+#######################################
+
+poll	KEYWORD2
+pressed	KEYWORD2
+forward	KEYWORD2
+backward	KEYWORD2
+turnLeft	KEYWORD2
+turnRight	KEYWORD2
+stop	KEYWORD2
+distanceCm	KEYWORD2
+read	KEYWORD2
+center	KEYWORD2
+any	KEYWORD2
+to	KEYWORD2
+
+#######################################
+# Constants (LITERAL1)
+#######################################
+
+Button::Up	LITERAL1
+Button::Down	LITERAL1
+Button::Left	LITERAL1
+Button::Right	LITERAL1
+Button::Ok	LITERAL1
+Button::Back	LITERAL1
