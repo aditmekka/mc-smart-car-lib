@@ -1,0 +1,17 @@
+# Build output
+.pio/
+build/
+*.elf
+*.hex
+*.bin
+*.o
+*.a
+*.d
+
+# Editors and OS
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
